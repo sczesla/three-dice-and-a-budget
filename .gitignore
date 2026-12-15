@@ -1,0 +1,9 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Local scratch and backup files
+*.ipynb_save*
+*_empty.ipynb
+nohup.out
+p.py
