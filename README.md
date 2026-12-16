@@ -10,7 +10,7 @@ how many records the analyst should buy before she commits to an answer.
 
 ## Read it
 
-* **Rendered:** [view on nbviewer](https://nbviewer.org/github/sczesla/three-dice-and-a-budget/blob/main/dice_mixture_model.ipynb)
+* **Rendered:** [view on nbviewer](https://nbviewer.org/github/sczesla/three-dice-and-a-budget/blob/HEAD/dice_mixture_model.ipynb)
 * **Run it in the browser:** [open in Colab](https://colab.research.google.com/github/sczesla/three-dice-and-a-budget/blob/main/dice_mixture_model.ipynb)
 
 ## What you will find
